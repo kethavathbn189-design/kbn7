@@ -1,10 +1,37 @@
 @import "tailwindcss";
 
+@theme {
+  /* Royal Amethyst & Cyber Violet palette for kbn7 */
+  --color-emerald-50: #faf5ff;
+  --color-emerald-100: #f3e8ff;
+  --color-emerald-200: #e9d5ff;
+  --color-emerald-300: #d8b4fe;
+  --color-emerald-400: #c084fc;
+  --color-emerald-500: #a855f7;
+  --color-emerald-600: #9333ea;
+  --color-emerald-700: #7e22ce;
+  --color-emerald-800: #6b21a8;
+  --color-emerald-900: #581c87;
+  --color-emerald-950: #2e0854;
+
+  --color-teal-50: #fdf4ff;
+  --color-teal-100: #fae8ff;
+  --color-teal-200: #f5d0fe;
+  --color-teal-300: #f0abfc;
+  --color-teal-400: #e879f9;
+  --color-teal-500: #d946ef;
+  --color-teal-600: #c026d3;
+  --color-teal-700: #a21caf;
+  --color-teal-800: #86198f;
+  --color-teal-900: #701a75;
+  --color-teal-950: #3b073e;
+}
+
 :root {
-  --stadium-bg: #020817;
-  --stadium-surface: #0f172a;
-  --stadium-green: #10b981;
-  --stadium-blue: #0ea5e9;
+  --stadium-bg: #090514;
+  --stadium-surface: #130c24;
+  --stadium-green: #a855f7;
+  --stadium-blue: #38bdf8;
   --stadium-gold: #f59e0b;
   --stadium-red: #ef4444;
 }
@@ -16,6 +43,11 @@ body {
   overflow-x: hidden;
 }
 
+::selection {
+  background-color: #9333ea;
+  color: #ffffff;
+}
+
 /* WCAG 2.4.7 Focus Visible */
 :focus-visible {
   outline: 2px solid var(--stadium-green);
@@ -24,11 +56,29 @@ body {
 }
 
 .glass-card {
-  background: rgba(15, 23, 42, 0.7);
+  background: rgba(19, 12, 36, 0.75);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(148, 163, 184, 0.1);
+  border: 1px solid rgba(168, 85, 247, 0.15);
   border-radius: 1rem;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090514;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #581c87;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7e22ce;
 }
 
 @keyframes fadeIn {
@@ -49,3 +99,4 @@ body {
 .font-arabic {
   font-family: 'Noto Sans Arabic', Tahoma, sans-serif;
 }
+
